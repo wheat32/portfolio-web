@@ -148,6 +148,12 @@
     display: block;
 }
 
+/* White in both themes, for logos with dark lettering on a transparent background */
+.company-logo.light-backdrop {
+    background: #fff;
+    padding: 1rem;
+}
+
 .freelance-logo {
     background: linear-gradient(135deg, #8B5CF6 0%, #7C42E7 100%);
     border-color: #8B5CF6;

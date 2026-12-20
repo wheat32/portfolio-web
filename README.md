@@ -37,8 +37,8 @@ A modern, responsive portfolio website built with **Blazor Server** and **ASP.NE
 - Photo gallery with professional headshots
 
 #### 💼 Experiences
-- **Main Overview**: Timeline of all professional positions (5 companies, 8+ years)
-- **South Hills Details**: In-depth look at current role as IT/Software Development Instructor & Software Engineer
+- **Main Overview**: Timeline of all professional positions (6 companies, 8+ years)
+- **South Hills Details**: In-depth look at previous role as IT/Software Development Instructor & Software Engineer
   - 15+ courses taught
   - Custom tools developed (Grading Tools Suite, shsdp.dev platform)
   - System modernization (.NET Framework → .NET Core 10)
@@ -159,11 +159,11 @@ This project is licensed under the **GNU General Public License v3.0** - see the
 ## 👨‍💻 About Me
 
 **Nicholas E. Page**  
-IT/Software Development Instructor & Software Engineer
+.NET Developer at [Cyncly](https://www.cyncly.com/)
 
 - 🎓 B.S. in Computer Science - Lock Haven University (Cum Laude, 3.511 GPA)
 - 💼 8+ years of professional software development experience
-- 🏫 Teaching 15+ courses at South Hills School of Business and Technology
+- 🏫 Previously taught 15+ courses at South Hills School of Business and Technology
 - 🛠️ Built custom Blazor tools for grading and student support
 - 📚 Expertise in C#, ASP.NET, Java, JavaScript, Python, and more
 
